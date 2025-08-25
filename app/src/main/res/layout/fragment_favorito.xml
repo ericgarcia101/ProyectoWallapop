@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragments.FragmentFavorito">
+
+    <!-- Título de Favoritos -->
+    <TextView
+        android:id="@+id/tvTituloFavoritos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="FAVORITOS"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:background="#E1BEE7" /> <!-- Morado claro (#E1BEE7) -->
+
+    <!-- RecyclerView para mostrar los artículos favoritos -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_productorFav"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"
+        tools:listitem="@layout/item_productos" />
+
+</LinearLayout>

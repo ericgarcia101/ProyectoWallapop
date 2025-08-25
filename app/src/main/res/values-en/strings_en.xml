@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">SimarroPop</string>
+    <string name="welcome_image">Welcome Image</string>
+    <string name="ya_tienes_una_cuenta">Already have an account?</string>
+    <string name="inicia_sesion">Log in!</string>
+    <string name="registrar">Sign up here</string>
+
+    <string name="bienvenida">Welcome to our app!</string>
+    <string name="obligatorio" />
+    <string name="correoElectronico">Email\n</string>
+    <string name="contrasenya">Password</string>
+    <string name="btn_entrar">Access profile\n</string>
+    <string name="has_olvidado_tu_contrasenya">Forgot your password?</string>
+    <string name="estas_a_un_paso_de_vender">You are one step away from selling!</string>
+    <string name="nombre">First Name</string>
+    <string name="apelidos">Last Name</string>
+    <string name="ubicacion">Location</string>
+    <string name="fechaNacimiento">Date of birth</string>
+    <string name="crear_cuenta">Create account\n</string>
+    <string name="title_activity_settings">SettingsActivity</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails</string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+    <string name="perfil">Profile</string>
+    <string name="imagen_producto">Product Image</string>
+    <string name="estado">Status</string>
+    <string name="etiquetas">Tags</string>
+    <string name="describe_el_producto">Describe the product</string>
+    <string name="precio">Price</string>
+    <string name="publicar_producto">Publish product</string>
+    <string name="cancelar">Cancel</string>
+    <string name="anadir_producto">Add product</string>
+    <string name="modificar_producto">Modify product</string>
+    <string name="actualizar_producto">Update product</string>
+    <string name="actualiza_tus_datos">Update your data</string>
+    <string name="nueva_contrasenya">New password</string>
+    <string name="contrasenya_actual">Current password</string>
+    <string name="comprar_producto">Buy product</string>
+    <string name="resumen_compra">Purchase summary</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="google_maps_key">AIzaSyBag37Fjrihib_jbRpkOlfx-DqRwrt-f0E</string>
+    <string name="la_mejor_aplicaci_n_de_ventas_del_mundo">The best sales application in the world</string>
+    <string name="est_s_preparado_para_vender">Are you ready to sell?</string>
+    <string name="_500">500 €</string>
+    <string name="valora_tu_compra">Rate your purchase:</string>
+    <string name="_5">★★★★★ 5</string>
+    <string name="comenta_algo">Leave a comment...</string>
+    <string name="modificar_perfil">Edit Profile</string>
+    <string name="nombre2">First Name</string>
+    <string name="apellidos">Last Name</string>
+    <string name="correo_electr_nico">Email</string>
+    <string name="contrase_a">Password</string>
+    <string name="fecha_de_nacimiento">Date of birth</string>
+    <string name="localidad">City</string>
+    <string name="actualizar">Update</string>
+    <string name="cancelar2">Cancel</string>
+    <string name="buscar_ubicaci_n">Search location</string>
+    <string name="buscar">Search</string>
+    <string name="guardar">Save</string>
+    <string name="notificaciones">Notifications</string>
+    <string name="nombre_de_ejemplo">Example name</string>
+    <string name="fecha">Date:</string>
+    <string name="env_os_si">Shipping: Yes</string>
+    <string name="direccion">Address</string>
+    <string name="en_venta">For sale</string>
+    <string name="nombre_del_producto">Product name</string>
+    <string name="precio_del_producto">Product price</string>
+    <string name="comenta_algo2">Leave a comment...</string>
+    <string name="te_han_dado_5_estrellas">You received 5 stars!</string>
+    <string name="usuario123_me_ha_encantado_tu_producto">User123: I loved your product.</string>
+    <string name="hace_5_minutos">5 minutes ago</string>
+    <string name="env_o_disponible_s">Shipping available: Yes</string>
+    <string name="actualizar_datos">Update data</string>
+    <string name="ubicaci_n">Location</string>
+    <string name="idioma">Language</string>
+    <string name="eliminar_cuenta">Delete account</string>
+    <string name="cerrar_sesi_n">Log out</string>
+    <string name="a_adir_producto">Add Product</string>
+    <string name="premium">Premium 10$</string>
+
+
+</resources>

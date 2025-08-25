@@ -1,0 +1,43 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Categoría de Cuenta -->
+    <PreferenceCategory android:title="Cuenta">
+    <!-- ListPreference para cambiar el idioma -->
+            <ListPreference
+                android:key="language_preference"
+                android:title="Idioma"
+                android:summary="Selecciona el idioma"
+                android:defaultValue="es"
+                android:entries="@array/language_entries"
+                android:entryValues="@array/language_values"
+                android:icon="@drawable/ic_language"/>
+
+
+        <!-- Preferencia para ubicación -->
+    <Preference
+        android:key="location_preference"
+        android:title="@string/ubicaci_n"
+        android:icon="@drawable/ic_location"
+        android:selectable="true" />
+
+        <Preference
+            android:key="actualizar_datos"
+            android:title="@string/actualizar_datos"
+            android:icon="@drawable/ic_account"
+            android:selectable="true" />
+
+        <Preference
+            android:key="hazte_premium"
+            android:title="@string/premium"
+            android:icon="@drawable/ic_star"
+            android:selectable="true" />
+
+        <Preference
+            android:key="cerrar_sesion"
+            android:title="@string/cerrar_sesi_n"
+            android:icon="@drawable/ic_close"
+            android:selectable="true" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
